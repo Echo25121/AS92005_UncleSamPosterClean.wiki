@@ -1,7 +1,7 @@
 This is the feedback for my uncle sam poster.
 
-Tuekin:
+Tuekin: Text is off center
 
-Nathan:
+Nathan: Label the trash bag
 
-Darrin:
+Darrin: Bag is too wide and needs to be more droopy
