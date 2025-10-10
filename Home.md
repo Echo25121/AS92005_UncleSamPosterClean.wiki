@@ -1,7 +1,5 @@
 Welcome to the AS92005_EchoWheeler wiki!
 #
-What would YOU do to help clean our planet?
+This poster was made to inspire people to keep a clean earth.
 
-YOU could pick up trash or spread awareness to the cause.
-
-Or YOU could hang up posters to help people understand why we need to clean our planet. 
+The hope of this poster is to help people understad how their action negatively impact the planet.
